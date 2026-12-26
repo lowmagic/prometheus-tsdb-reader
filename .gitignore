@@ -1,2 +1,4 @@
 .env
 /prometheus-tsdb-reader
+
+/.state/
